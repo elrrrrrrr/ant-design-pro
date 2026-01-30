@@ -13,14 +13,14 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@v6
 
-      - name: Install Bun
-        uses: oven-sh/setup-bun@v2
+      - name: Install Utoo
+        uses: utooland/setup-utoo@v1
 
-      - name: Install dependencies with Bun
-        run: bun install
+      - name: Install dependencies with Utoo
+        run: ut install
 
       - name: Build project
-        run: bun run build
+        run: ut run build
 
       - name: Deploy to GitHub Pages
         uses: peaceiris/actions-gh-pages@v4
